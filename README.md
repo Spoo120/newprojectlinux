@@ -1,0 +1,2 @@
+# newprojectlinux
+linux commands
